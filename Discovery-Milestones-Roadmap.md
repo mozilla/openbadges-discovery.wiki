@@ -1,4 +1,4 @@
-### Mercury - Jan 17 
+### [Mercury - Jan 17](https://github.com/mozilla/openbadges-discovery/issues?milestone=1&state=closed) 
 * Getting all ducks in row
   * hiring
   * pathways content partners outreach
@@ -9,7 +9,7 @@
   * pathways page
   * pathways personalization
 
-### Venus - Feb 6
+### [Venus - Feb 6](https://github.com/mozilla/openbadges-discovery/issues?milestone=2&state=open)
 * All UX wireframes complete and uploaded on wiki
 * Implementation tickets created
 * Visual designer identified
@@ -19,7 +19,7 @@
 * Personas
 * Content collection plan
 
-### Earth - Feb 20
+### [Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
 * All UX wireframes complete and uploaded on wiki
 * Implementation tickets created
 * Visual designer identified
@@ -28,3 +28,10 @@
 * Digitize the pathway templates and paper prototype
 * Personas
 * Content collection plan
+
+### [Mars - March 4](https://github.com/mozilla/openbadges-discovery/issues?milestone=4&state=open)
+* Badge/pathways listing pages
+* Favorites
+* End to end discovery and pathways proof of concept finalized
+* User testing plan in place
+* UI finalized.
