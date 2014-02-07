@@ -17,21 +17,23 @@
 * Basic user login through Persona
 * Digitize the pathway templates and paper prototype
 * Personas
-* Content collection plan
+* Pathway Framework 1.0
 
 ### [Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
-* All UX wireframes complete and uploaded on wiki
-* Implementation tickets created
-* Visual designer identified
-* Re-arrangeable pathway populated with dummy data
-* Basic user login through Persona
-* Digitize the pathway templates and paper prototype
-* Personas
-* Content collection plan
+* Advisory board in place
+* Pathways Page working
+* Add/remove badges
+* Rest of page content
+* Content documentation process
+* Partner interviews 5
+* Earner stories 5
+
+
 
 ### [Mars - March 4](https://github.com/mozilla/openbadges-discovery/issues?milestone=4&state=open)
 * Badge/pathways listing pages
+* Splash page created
 * Favorites
 * End to end discovery and pathways proof of concept finalized
 * User testing plan in place
-* UI finalized.
+* UI design in progress.
