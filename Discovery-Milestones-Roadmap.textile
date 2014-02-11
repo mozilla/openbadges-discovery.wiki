@@ -1,4 +1,5 @@
-###![Mercury - Jan 17](https://github.com/mozilla/openbadges-discovery/issues?milestone=1&state=closed) 
+###[Mercury - Jan 17](https://github.com/mozilla/openbadges-discovery/issues?milestone=1&state=closed) 
+
 * Getting all ducks in row
   * hiring
   * pathways content partners outreach
