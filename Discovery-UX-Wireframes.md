@@ -3,7 +3,7 @@
 ## D2 / M2
 ![Directory Landing Loggedin](https://f.cloud.github.com/assets/1945209/2090865/f1092eec-8e99-11e3-9118-012d71dc755a.png)
 ## D3 / M3
-![Dashboard](https://f.cloud.github.com/assets/1945209/2091053/4ae21d3c-8e9c-11e3-87de-7ef0a99b3a8f.png)
+![Dashboard](https://f.cloud.github.com/assets/1945209/2142841/626206c0-936a-11e3-9ae1-c7980b2823c0.png)
 ## D4 / M4
 ![Pathway Landing Not Loggedin](https://f.cloud.github.com/assets/1945209/2091025/f153e07a-8e9b-11e3-8883-7222b09067a5.png)
 ## D5 / M5
