@@ -21,6 +21,7 @@
 * Pathway Framework 1.0
 
 ###[Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
+**Goal: Pull together an instance suitable for user testing**
 * Advisory board in place
 * Visual designer identified and onboarded
 * Pathways Page working
