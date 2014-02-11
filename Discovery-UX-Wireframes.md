@@ -8,4 +8,4 @@
 ![Pathway View Similar](https://f.cloud.github.com/assets/1945209/2090998/8ceecf1e-8e9b-11e3-8a2d-fd12c930daf9.png)
 ![Pathway Add Badge](https://f.cloud.github.com/assets/1945209/2090940/ede3052a-8e9a-11e3-94d9-d39e48df7d41.png)
 ![Pathway Page Remove](https://f.cloud.github.com/assets/1945209/2090878/31585770-8e9a-11e3-9d8e-a3d627d88837.png)
-
+!![Badge Page](https://f.cloud.github.com/assets/1945209/2090957/0b560a12-8e9b-11e3-8b0c-e5bb4109244b.png)
