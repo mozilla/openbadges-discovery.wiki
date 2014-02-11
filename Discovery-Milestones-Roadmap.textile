@@ -1,4 +1,4 @@
-###[Mercury - Jan 17](https://github.com/mozilla/openbadges-discovery/issues?milestone=1&state=closed) 
+###![Mercury - Jan 17](https://github.com/mozilla/openbadges-discovery/issues?milestone=1&state=closed) 
 * Getting all ducks in row
   * hiring
   * pathways content partners outreach
@@ -9,7 +9,7 @@
   * pathways page
   * pathways personalization
 
-###[Venus - Feb 6](https://github.com/mozilla/openbadges-discovery/issues?milestone=2&state=open)
+###![Venus - Feb 6](https://github.com/mozilla/openbadges-discovery/issues?milestone=2&state=open)
 * All UX wireframes complete and uploaded on wiki
 * Implementation tickets created
 * Visual designer identified
@@ -19,7 +19,7 @@
 * Personas
 * Pathway Framework 1.0
 
-###[Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
+###![Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
 * Advisory board in place
 * Pathways Page working
 * Add/remove badges
@@ -30,7 +30,7 @@
 
 
 
-###[Mars - March 4](https://github.com/mozilla/openbadges-discovery/issues?milestone=4&state=open)
+###![Mars - March 4](https://github.com/mozilla/openbadges-discovery/issues?milestone=4&state=open)
 * Badge/pathways listing pages
 * Splash page created
 * Favorites
