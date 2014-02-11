@@ -21,22 +21,31 @@
 * Pathway Framework 1.0
 
 ###[Earth - Feb 20](https://github.com/mozilla/openbadges-discovery/issues?milestone=3&state=open)
-**Goal: Pull together an instance suitable for user testing**
 * Advisory board in place
 * Visual designer identified and onboarded
 * Pathways Page working
 * Add/remove badges
 * Rest of page content
-* Connecting Get Started Quiz with relevant badges and pathways results
+* Think about logic for connecting Get Started Quiz with relevant badges and pathways results
 * Content documentation process
 * Partner interviews 5
 * Earner stories 5
+* user testing sessions identified
+* user tests planned
 
 ###[Mars - March 4](https://github.com/mozilla/openbadges-discovery/issues?milestone=4&state=open)
-* 
+**Goal: Pull together an instance suitable for user testing**
 * Badge/pathways listing pages
 * Splash page created
 * Favorites
 * End to end discovery and pathways proof of concept finalized
 * User testing plan in place
 * UI design in progress.
+* brand design in progress
+
+###[Jupiter - March 18]
+**Goal: Branding and UI applied to site, real badges are loaded up to test pathways proof of concept]
+* user interface applied to the site
+  * design UI
+  * branding
+* Iterate on based on user testing feedback
