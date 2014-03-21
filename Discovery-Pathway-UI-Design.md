@@ -12,5 +12,6 @@ Pathway page Add badges
 
 # D9 / M9
 Pathway page Add storybit
-![09_discovery-pathway-page-add-storybit](https://f.cloud.github.com/assets/6721026/2479042/1029f4f8-b08e-11e3-9ced-23fcd2bfe594.jpg)
+![09_discovery-pathway-page-add-storybit](https://f.cloud.github.com/assets/6721026/2479065/79e238ce-b08e-11e3-97f2-cea48ba112c5.jpg)
+
 
