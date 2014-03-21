@@ -8,7 +8,7 @@ Pathway page Pledged
 
 # D8 / M8
 Pathway page Add badges
-![08_discovery-pathway-page-add-badges](https://f.cloud.github.com/assets/6721026/2479021/51d4bb6e-b08d-11e3-9bbf-7012f8345292.jpg)
+![08_discovery-pathway-page-add-badges](https://f.cloud.github.com/assets/6721026/2479138/135c1230-b090-11e3-9d37-f069e866c5d7.jpg)
 
 # D9 / M9
 Pathway page Add storybit
