@@ -14,4 +14,7 @@ Pathway page Add badges
 Pathway page Add storybit
 ![09_discovery-pathway-page-add-storybit](https://f.cloud.github.com/assets/6721026/2479065/79e238ce-b08e-11e3-97f2-cea48ba112c5.jpg)
 
+# D10 / M10
+![10_discovery-pathway-page-remove-part](https://f.cloud.github.com/assets/6721026/2479086/0e29eb08-b08f-11e3-8255-7b139a6dc8af.jpg)
+
 
