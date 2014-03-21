@@ -1,7 +1,11 @@
 # D4 / M4
-Pathway landing
+Pathway Landing
 ![04_pathway-landing](https://f.cloud.github.com/assets/6721026/2478856/21821032-b089-11e3-8623-d729a15ef8f4.jpg)
 
 # D5 / M5
-Pathway pledged
+Pathway Pledged
 ![05_discovery-pathway-page-pledged](https://f.cloud.github.com/assets/6721026/2478893/00d10bda-b08a-11e3-91db-fae31dd2c9f4.jpg)
+
+# D8 / M8
+Pathway Add badges
+![08_discovery-pathway-page-add-badges](https://f.cloud.github.com/assets/6721026/2478967/f8a0587e-b08b-11e3-918b-268ec3ec3a2b.jpg)
