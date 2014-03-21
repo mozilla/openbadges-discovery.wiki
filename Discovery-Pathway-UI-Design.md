@@ -8,4 +8,4 @@ Pathway Pledged
 
 # D8 / M8
 Pathway Add badges
-![08_discovery-pathway-page-add-badges](https://f.cloud.github.com/assets/6721026/2478967/f8a0587e-b08b-11e3-918b-268ec3ec3a2b.jpg)
+![08_discovery-pathway-page-add-badges](https://f.cloud.github.com/assets/6721026/2479021/51d4bb6e-b08d-11e3-9bbf-7012f8345292.jpg)
