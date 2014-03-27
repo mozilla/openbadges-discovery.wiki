@@ -10,7 +10,7 @@ Pathway page Pledged
 
 # D8 / M8
 Pathway page Add badges
-![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2536386/f37d51d6-b59e-11e3-9636-87f1b76ea74d.jpg)
+![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2536420/a25701a2-b59f-11e3-8ced-c284fe008ff2.jpg)
 ![08_discovery-pathway-page-add-badges_mobile](https://cloud.githubusercontent.com/assets/6721026/2536387/ffa69df0-b59e-11e3-9716-0800e55e6250.jpg)
 
 # D9 / M9
