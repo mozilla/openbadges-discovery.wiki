@@ -2,6 +2,12 @@
 Landing page
 ![d1 m1 discovery_landing-page](https://cloud.githubusercontent.com/assets/6721026/2710580/336552de-c4c3-11e3-82d8-e5457ecd54a1.jpg)
 
+
+# D2 / M2
+Landing page - Logged in
+![d2 discovery_landing-page_logged-in](https://cloud.githubusercontent.com/assets/6721026/2710596/6ebdfe30-c4c3-11e3-9189-6738aaea3bdd.jpg)
+
+
 # D4 / M4
 Pathway Landing
 ![04_pathway-landing](https://cloud.githubusercontent.com/assets/6721026/2536378/d2eec68e-b59e-11e3-9af8-106d4e87e045.jpg)
