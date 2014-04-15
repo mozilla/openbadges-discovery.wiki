@@ -39,4 +39,4 @@ Remove parts
 
 # D11 / M11
 Badge page
-![d11 discovery-badge-page](https://cloud.githubusercontent.com/assets/6721026/2710625/caf9b928-c4c3-11e3-987f-d90f0609bc59.jpg)
+![d11 discovery-badge-page](https://cloud.githubusercontent.com/assets/6721026/2710693/92854246-c4c4-11e3-897f-0b3cece4b8fd.jpg)
