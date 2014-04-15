@@ -11,7 +11,7 @@ Landing page - Logged in
 # D3 / M3
 Dashboard page
 ![d3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710943/cc9cdb08-c4c7-11e3-8913-a4ce49537af3.jpg)
-![m3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710949/e5efdd3a-c4c7-11e3-8cff-b6faf24e7403.jpg)
+![m3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2711018/fbeba4b0-c4c8-11e3-9db6-fe925c58eaeb.jpg)
 
 
 # D4 / M4
