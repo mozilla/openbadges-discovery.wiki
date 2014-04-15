@@ -32,3 +32,6 @@ Remove parts
 ![10_discovery-pathway-page-remove-part](https://cloud.githubusercontent.com/assets/6721026/2536390/1db04fe4-b59f-11e3-8b20-7764fcfc8115.jpg)
 
 
+# D11 / M11
+Badge page
+![d11 discovery-badge-page](https://cloud.githubusercontent.com/assets/6721026/2710625/caf9b928-c4c3-11e3-987f-d90f0609bc59.jpg)
