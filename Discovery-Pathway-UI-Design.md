@@ -10,7 +10,7 @@ Landing page - Logged in
 
 # D3 / M3
 Dashboard page
-![d3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710643/08c038ea-c4c4-11e3-8154-7e72037d3cdb.jpg)
+![d3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710668/55ff2472-c4c4-11e3-8c49-3c841fdd173f.jpg)
 
 
 # D4 / M4
