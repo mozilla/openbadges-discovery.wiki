@@ -10,8 +10,8 @@ Pathway page Pledged
 
 # D8 / M8
 Pathway page Add badges
-![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2536420/a25701a2-b59f-11e3-8ced-c284fe008ff2.jpg)
-![08_discovery-pathway-page-add-badges_mobile](https://cloud.githubusercontent.com/assets/6721026/2536387/ffa69df0-b59e-11e3-9716-0800e55e6250.jpg)
+![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2710474/da752b1e-c4c1-11e3-9fb5-6d1a502ecbb5.jpg)
+![08_discovery-pathway-page-add-badges_mobile](https://cloud.githubusercontent.com/assets/6721026/2710477/e662beb4-c4c1-11e3-94e6-e8a63f8ae9f4.jpg)
 
 # D9 / M9
 Pathway page Add storybit
