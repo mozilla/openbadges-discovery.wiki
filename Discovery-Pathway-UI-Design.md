@@ -28,6 +28,7 @@ Pathway page Add storybit
 ![09_discovery-pathway-page-add-storybit](https://cloud.githubusercontent.com/assets/6721026/2536388/0c727e28-b59f-11e3-8f01-99c2f4d8f55f.jpg)
 
 # D10 / M10
+Remove parts
 ![10_discovery-pathway-page-remove-part](https://cloud.githubusercontent.com/assets/6721026/2536390/1db04fe4-b59f-11e3-8b20-7764fcfc8115.jpg)
 
 
