@@ -8,6 +8,11 @@ Landing page - Logged in
 ![d2 discovery_landing-page_logged-in](https://cloud.githubusercontent.com/assets/6721026/2710596/6ebdfe30-c4c3-11e3-9189-6738aaea3bdd.jpg)
 
 
+# D3 / M3
+Dashboard page
+![d3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710643/08c038ea-c4c4-11e3-8154-7e72037d3cdb.jpg)
+
+
 # D4 / M4
 Pathway Landing
 ![04_pathway-landing](https://cloud.githubusercontent.com/assets/6721026/2536378/d2eec68e-b59e-11e3-9af8-106d4e87e045.jpg)
