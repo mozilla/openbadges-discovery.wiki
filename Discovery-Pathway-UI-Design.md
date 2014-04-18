@@ -10,8 +10,8 @@ Landing page - Logged in
 
 # D3 / M3
 Dashboard page
-![3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2741674/5bf7bcfc-c6f1-11e3-8301-94d8f64bb7e9.jpg)
-![3 discovery-dashboard_mobile](https://cloud.githubusercontent.com/assets/6721026/2741678/85dd8060-c6f1-11e3-98ad-5295ff8edb5d.jpg)
+![3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2745935/c15aa2e8-c73d-11e3-8b2f-9fdfb9cbc002.jpg)
+![3 discovery-dashboard_mobile](https://cloud.githubusercontent.com/assets/6721026/2745941/d4e207de-c73d-11e3-9e51-f34fb79b5206.jpg)
 
 
 # D4 / M4
@@ -28,6 +28,10 @@ Pathway page Pledged
 pathway page View similar
 ![6 discovery_pathway-view-similar_d](https://cloud.githubusercontent.com/assets/6721026/2741708/2b7e01c0-c6f2-11e3-8b03-c2b5cced5d3f.jpg)
 ![6 discovery_pathway-view-similar_m](https://cloud.githubusercontent.com/assets/6721026/2741714/383226da-c6f2-11e3-92e6-ccb2e52ca8d9.jpg)
+
+
+# D7 / M7
+D7 / M7 turned out to be obsolete, all draggable elements will be draggable by default.
 
 
 # D8 / M8
