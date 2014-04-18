@@ -1,16 +1,16 @@
 # D1 / M1
 Landing page
-![d1 m1 discovery_landing-page](https://cloud.githubusercontent.com/assets/6721026/2710580/336552de-c4c3-11e3-82d8-e5457ecd54a1.jpg)
+![1 discovery_landing-page](https://cloud.githubusercontent.com/assets/6721026/2741665/3e588f00-c6f1-11e3-99bc-7a5125444c82.jpg)
 
 
 # D2 / M2
 Landing page - Logged in
-![d2 discovery_landing-page_logged-in](https://cloud.githubusercontent.com/assets/6721026/2710596/6ebdfe30-c4c3-11e3-9189-6738aaea3bdd.jpg)
+![2 discovery_landing-page_logged-in](https://cloud.githubusercontent.com/assets/6721026/2741670/4f071fba-c6f1-11e3-88a0-8e97b956d2b2.jpg)
 
 
 # D3 / M3
 Dashboard page
-![d3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2710943/cc9cdb08-c4c7-11e3-8913-a4ce49537af3.jpg)
+![3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2741674/5bf7bcfc-c6f1-11e3-8301-94d8f64bb7e9.jpg)
 ![m3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2711018/fbeba4b0-c4c8-11e3-9db6-fe925c58eaeb.jpg)
 
 
