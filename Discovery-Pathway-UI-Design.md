@@ -26,7 +26,7 @@ Pathway page Pledged
 
 # D6 / M6
 pathway page View similar
-![6 discovery_pathway-view-similar_d](https://cloud.githubusercontent.com/assets/6721026/2741708/2b7e01c0-c6f2-11e3-8b03-c2b5cced5d3f.jpg)
+![6 discovery_pathway-view-similar_d](https://cloud.githubusercontent.com/assets/6721026/2745985/5bd20686-c73e-11e3-8acc-1e775e9a3ed3.jpg)
 ![6 discovery_pathway-view-similar_m](https://cloud.githubusercontent.com/assets/6721026/2741714/383226da-c6f2-11e3-92e6-ccb2e52ca8d9.jpg)
 
 
