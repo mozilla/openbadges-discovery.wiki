@@ -11,33 +11,33 @@ Landing page - Logged in
 # D3 / M3
 Dashboard page
 ![3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2741674/5bf7bcfc-c6f1-11e3-8301-94d8f64bb7e9.jpg)
-![m3 discovery-dashboard](https://cloud.githubusercontent.com/assets/6721026/2711018/fbeba4b0-c4c8-11e3-9db6-fe925c58eaeb.jpg)
+![3 discovery-dashboard_mobile](https://cloud.githubusercontent.com/assets/6721026/2741678/85dd8060-c6f1-11e3-98ad-5295ff8edb5d.jpg)
 
 
 # D4 / M4
 Pathway Landing
-![04_pathway-landing](https://cloud.githubusercontent.com/assets/6721026/2536378/d2eec68e-b59e-11e3-9af8-106d4e87e045.jpg)
+![4_pathway-landing-v2](https://cloud.githubusercontent.com/assets/6721026/2741681/927cb3e0-c6f1-11e3-8c30-0ca03305372b.jpg)
 
 
 # D5 / M5
 Pathway page Pledged
-![05_discovery-pathway-page-pledged](https://cloud.githubusercontent.com/assets/6721026/2536382/e2fee522-b59e-11e3-8a02-5dee61c3cc22.jpg)
+![5_discovery-pathway-page-pledged-v2](https://cloud.githubusercontent.com/assets/6721026/2741685/9d2cbc86-c6f1-11e3-8286-0d6b0fd1755a.jpg)
 
 
 # D8 / M8
 Pathway page Add badges
-![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2710556/ebf5a91c-c4c2-11e3-9a3d-f937763fdad7.jpg)
-![08_discovery-pathway-page-add-badges_mobile](https://cloud.githubusercontent.com/assets/6721026/2710543/c0e86cf0-c4c2-11e3-8906-8faf19b1bbcf.jpg)
+![08_discovery-pathway-page-add-badges_desktop](https://cloud.githubusercontent.com/assets/6721026/2741689/bef908ec-c6f1-11e3-914f-e6fe1276b1e7.jpg)
+![08_discovery-pathway-page-add-badges_mobile](https://cloud.githubusercontent.com/assets/6721026/2741691/cbf714f8-c6f1-11e3-8271-bd125f6ed4be.jpg)
 
 # D9 / M9
 Pathway page Add storybit
-![09_discovery-pathway-page-add-storybit](https://cloud.githubusercontent.com/assets/6721026/2536388/0c727e28-b59f-11e3-8f01-99c2f4d8f55f.jpg)
+![09_discovery-pathway-page-add-storybit](https://cloud.githubusercontent.com/assets/6721026/2741694/e1df24d6-c6f1-11e3-8640-ec97495f1f02.jpg)
 
 # D10 / M10
 Remove parts
-![10_discovery-pathway-page-remove-part](https://cloud.githubusercontent.com/assets/6721026/2536390/1db04fe4-b59f-11e3-8b20-7764fcfc8115.jpg)
+![10_discovery-pathway-page-remove-part](https://cloud.githubusercontent.com/assets/6721026/2741697/f61499ea-c6f1-11e3-88e4-e59a2df1db90.jpg)
 
 
 # D11 / M11
 Badge page
-![d11 discovery-badge-page](https://cloud.githubusercontent.com/assets/6721026/2710693/92854246-c4c4-11e3-897f-0b3cece4b8fd.jpg)
+![11 discovery-badge-page](https://cloud.githubusercontent.com/assets/6721026/2741703/0c837a20-c6f2-11e3-905f-92a98bcff2f2.jpg)
